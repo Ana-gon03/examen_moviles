@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Colores principales -->
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Colores para la aplicación -->
+    <color name="green">#4CAF50</color>
+    <color name="red">#F44336</color>
+    <color name="orange">#FF9800</color>
+    <color name="blue">#2196F3</color>
+
+    <!-- Tema IPN -->
+    <color name="primary_ipn">#9C0720</color>
+    <color name="primary_dark_ipn">#750618</color>
+    <color name="secondary_ipn">#212121</color>
+
+    <!-- Tema ESCOM -->
+    <color name="primary_escom">#2196F3</color>
+    <color name="primary_dark_escom">#1976D2</color>
+    <color name="secondary_escom">#FF9800</color>
+
+    <!-- Colores por defecto (usar IPN como default) -->
+    <color name="primary_color">@color/primary_ipn</color>
+    <color name="primary_dark">@color/primary_dark_ipn</color>
+    <color name="secondary_color">@color/secondary_ipn</color>
+</resources>
